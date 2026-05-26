@@ -131,6 +131,7 @@ jupyter notebook notebooks/01_forecasting_predictive_analytics.ipynb
 
 Chạy từng cell từ trên xuống. Sau mỗi phần, đọc kỹ câu hỏi phân tích.
 
+
 ## 7. Deploy model bằng FastAPI
 
 Sau khi train model xong:
